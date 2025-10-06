@@ -1,4 +1,4 @@
 #include<stdio.h>
 void main()
-{ printf("hello lbrce");
+{ printf("hello msme tech");
 }
